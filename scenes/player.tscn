@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c7k2yi31hsh5x"]
+
+[ext_resource type="Texture2D" uid="uid://cfgsym20ryveo" path="res://assets/kenney_space-shooter-redux/PNG/playerShip1_blue.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://d37m7g1d1c4ci" path="res://scenes/player.gd" id="1_g2els"]
+
+[node name="player" type="CharacterBody2D" unique_id=1892344557]
+collision_mask = 6
+script = ExtResource("1_g2els")
+
+[node name="playerImage" type="Sprite2D" parent="." unique_id=706637918]
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1010180636]
+polygon = PackedVector2Array(11, -12, 36, 2, 50, -7, 46, 25, 13, 28, 7, 37, -7, 38, -13, 27, -46, 25, -48, -7, -35, 2, -13, -11, -8, -38, 8, -38)
